@@ -1,0 +1,9 @@
+{
+  "name": "OmniDev AI - Visual Coding Assistant",
+  "description": "An autonomous AI coding companion that watches your screen to help you program, debug, and design using computer vision and Gemini 2.5 Flash.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "display-capture"
+  ]
+}
